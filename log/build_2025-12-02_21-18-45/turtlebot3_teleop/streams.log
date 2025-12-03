@@ -1,0 +1,17 @@
+[0.528s] Invoking command in '/home/soon/Robot_Control_Programming/build/turtlebot3_teleop': PYTHONPATH=/home/soon/Robot_Control_Programming/build/turtlebot3_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/soon/Robot_Control_Programming/install/turtlebot3_teleop/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/soon/Robot_Control_Programming/build/turtlebot3_teleop/build --no-deps symlink_data
+[0.669s] running develop
+[0.775s] running egg_info
+[0.778s] writing turtlebot3_teleop.egg-info/PKG-INFO
+[0.778s] writing dependency_links to turtlebot3_teleop.egg-info/dependency_links.txt
+[0.779s] writing entry points to turtlebot3_teleop.egg-info/entry_points.txt
+[0.779s] writing requirements to turtlebot3_teleop.egg-info/requires.txt
+[0.779s] writing top-level names to turtlebot3_teleop.egg-info/top_level.txt
+[0.780s] reading manifest file 'turtlebot3_teleop.egg-info/SOURCES.txt'
+[0.780s] writing manifest file 'turtlebot3_teleop.egg-info/SOURCES.txt'
+[0.781s] running build_ext
+[0.781s] Creating /home/soon/Robot_Control_Programming/install/turtlebot3_teleop/lib/python3.10/site-packages/turtlebot3-teleop.egg-link (link to .)
+[0.782s] Installing teleop_keyboard script to /home/soon/Robot_Control_Programming/install/turtlebot3_teleop/lib/turtlebot3_teleop
+[0.782s] 
+[0.782s] Installed /home/soon/Robot_Control_Programming/build/turtlebot3_teleop
+[0.782s] running symlink_data
+[0.799s] Invoked command in '/home/soon/Robot_Control_Programming/build/turtlebot3_teleop' returned '0': PYTHONPATH=/home/soon/Robot_Control_Programming/build/turtlebot3_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/soon/Robot_Control_Programming/install/turtlebot3_teleop/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/soon/Robot_Control_Programming/build/turtlebot3_teleop/build --no-deps symlink_data
